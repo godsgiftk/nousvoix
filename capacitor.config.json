@@ -1,0 +1,12 @@
+{
+  "appId": "com.nousvoix.ourstories",
+  "appName": "NousVoix",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ais-pre-w6oxf6furfrp5v57irwiq6-715893115639.europe-west3.run.app",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#FBF9F5"
+  }
+}

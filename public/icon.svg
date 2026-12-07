@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NousVoix, Our Stories">
+  <rect width="512" height="512" rx="96" fill="#14532D" />
+  <path
+    d="M196 184a86 86 0 0 1 120 0M218 212a54 54 0 0 1 76 0M240 240a24 24 0 0 1 32 0"
+    fill="none"
+    stroke="#C26D27"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+  <path
+    d="M144 236c38 0 74 14 102 36v112c-28-20-64-32-102-32V236zm224 0c-38 0-74 14-102 36v112c28-20 64-32 102-32V236z"
+    fill="#FBF9F5"
+  />
+  <path
+    d="M126 254v114c42 0 88 12 130 34 42-22 88-34 130-34V254"
+    fill="none"
+    stroke="#FBF9F5"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,36 @@
+{
+  "packageId": "com.nousvoix.ourstories",
+  "host": "ais-pre-w6oxf6furfrp5v57irwiq6-715893115639.europe-west3.run.app",
+  "name": "NousVoix, Our Stories",
+  "launcherName": "NousVoix",
+  "display": "standalone",
+  "themeColor": "#14532D",
+  "themeColorDark": "#0F3F22",
+  "navigationColor": "#FBF9F5",
+  "navigationColorDark": "#1C1917",
+  "backgroundColor": "#FBF9F5",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-w6oxf6furfrp5v57irwiq6-715893115639.europe-west3.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-w6oxf6furfrp5v57irwiq6-715893115639.europe-west3.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "nousvoix"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://ais-pre-w6oxf6furfrp5v57irwiq6-715893115639.europe-west3.run.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 24,
+  "orientation": "portrait-primary"
+}
